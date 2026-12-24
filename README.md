@@ -1,1 +1,3 @@
-# Anime-Battle-Game
+export default {
+  base: '/The-Anime-Cross-Verse-Game/',
+}# Anime-Battle-Game
